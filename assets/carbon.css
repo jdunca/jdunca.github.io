@@ -20,13 +20,12 @@ a:hover {color:var(--ink)}
 :focus-visible {outline:2px solid var(--accent);outline-offset:4px}
 .skip {position:absolute;left:-9999px}
 .skip:focus {left:4%;top:5px;background:var(--paper);padding:10px}
-header,nav,.brand,.contact {display:flex;align-items:center}
+header,nav,.contact {display:flex;align-items:center}
 header {justify-content:space-between;padding:21px 0;border-bottom:1px solid var(--ink)}
-.brand,nav a {color:inherit;text-decoration:none}
-.brand {font-size:clamp(22px,2.2vw,32px);font-weight:700;line-height:1;letter-spacing:-.045em;gap:14px}
-.brand:before {content:"";background:var(--accent);width:.45em;height:.45em}
+nav a {color:inherit;text-decoration:none}
+header::before {content:"";background:var(--accent);width:13px;height:13px}
 nav {gap:clamp(20px,3vw,52px);font-size:1.08em}
-nav [aria-current],nav a:hover,.brand:hover {color:var(--accent)}
+nav [aria-current],nav a:hover {color:var(--accent)}
 .wrap {display:grid;grid-template-columns:30% 65%;gap:5%;padding:clamp(32px,4vw,65px) 0 100px}
 aside {max-width:36ch;align-self:start;position:sticky;top:40px;font-size:clamp(17px,1.4vw,21px);line-height:1.42;letter-spacing:-.015em}
 .name,.label,article h1:first-of-type {font-size:clamp(34px,3.55vw,54px);letter-spacing:-.052em;font-weight:700;line-height:1.07;margin:0;text-wrap:balance}
@@ -74,21 +73,22 @@ pre,table {display:block;overflow:auto;background:#191817;padding:1rem;font-size
   body {width:89%;max-width:620px}
   header {flex-wrap:wrap;gap:20px;padding:22px 0 14px}
   nav {font-size:1rem;justify-content:space-between;width:100%;gap:6px}
-  .brand {font-size:26px}
   .wrap {display:block;padding:26px 0 60px}
   aside {max-width:none;margin-bottom:38px}
-  .name {display:none}
+  .name {margin-bottom:10px}
   .role {font-weight:600}
   .uni {font-size:.94em}
   .bio {margin-top:24px}
   .bio p {margin:8px 0 16px}
   .label {font-size:32px;padding-bottom:18px}
   .entry {padding:20px 0}
-  body:has(article) aside {display:none}
+  header::before {display:none}
+  body:has(article) aside {margin-bottom:28px}
+  body:has(article) aside :is(.bio,.contact) {display:none}
 }
 @media print {
   body,.role,.uni,article,article h1,article h2,a {background:white;color:black}
-  header nav,.bio,.contact,.back,.name {display:none}
+  header nav,.bio,.contact,.back {margin-bottom:10px}
   .wrap {display:block;padding:0}
   aside {position:static;max-width:none;margin-bottom:20px}
 }
