@@ -3,4 +3,4 @@
 Run `bundle install` and `bundle exec jekyll serve` to preview the site.
 Push to main to run the GitHub Pages workflow.
 
-Edit the profile once in _config.yml. Add a Markdown post in _posts with title, date and outlet, or add an external publication to _data/papers.yml. The homepage and Atom feed merge both sources by date. The Research page lists CIGI papers automatically. Other selected work, teaching, the public CV and About are in _tabs.
+Edit the profile in _config.yml. Add each publication once as a dated Markdown file in _posts. Follow the digital sovereignty post for the metadata, including publication group, byline, venue and original URL. Use year_only for items known only to the year. Put a description or abstract in the body. The template adds the publisher link after it. The homepage, Research list and feed are generated from the posts.

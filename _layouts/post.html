@@ -2,8 +2,17 @@
 layout: default
 ---
 <article>
+{% if page.publication %}
+<a class="back" href="/research/#{{ page.publication | slugify }}">← {{ page.publication }}</a>
+<h1>{{ page.title | escape }}</h1>
+<p class="by">{{ page.byline }} · {% if page.year_only %}{{ page.date | date: "%Y" }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}<br>
+<em>{{ page.venue | escape }}</em>{% if page.details %}, {{ page.details }}{% endif %}</p>
+{{ content }}
+<p><a href="{{ page.original }}">{% case page.publication %}{% when 'Book chapters' %}View the book at UBC Press{% when 'Policy papers' %}Read the paper at CIGI{% when 'Commentary' %}Read the original at {{ page.venue }}{% else %}Read the journal article{% endcase %} ↗</a></p>
+{% else %}
 <a class="back" href="/">← Writing &amp; research</a>
 <h1>{{ page.title | escape }}</h1>
-<p class="by">{{ page.date | date: "%B %-d, %Y" }} · {% for key in page.authors %}{{ site.data.authors[key].name }}{% unless forloop.last %}, {% endunless %}{% else %}Jamie Duncan{% endfor %}</p>
+<p class="by">{{ page.date | date: "%B %-d, %Y" }} · Jamie Duncan</p>
 {{ content }}
+{% endif %}
 </article>

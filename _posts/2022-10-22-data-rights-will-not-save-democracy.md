@@ -1,11 +1,16 @@
 ---
-outlet: The Globe and Mail · With Wendy Wong
-title: Data rights will not save democracy
-authors: [jamie_duncan, wendy_wong]
-tags: [opinion, media]
-date: 2022-10-22 
+title: "Data rights will not save democracy"
+publication: "Commentary"
+byline: "Jamie Duncan and Wendy Wong"
+venue: "The Globe and Mail"
+original: "https://www.theglobeandmail.com/opinion/article-data-rights-will-not-save-democracy/"
+outlet: "The Globe and Mail"
+date: "2022-10-22"
 ---
-This opinion piece originally appeared in the [Globe and Mail](https://www.theglobeandmail.com/opinion/article-data-rights-will-not-save-democracy/).
+
+We examine what Canada’s proposed privacy reforms leave out and how data trusts and co-operatives could give communities a say in the use of their data.
+
+## Original article
 
 *Jamie Duncan is a PhD student at the Centre for Criminology and Sociolegal Studies at the University of Toronto.*
 

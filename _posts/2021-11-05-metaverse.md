@@ -1,11 +1,16 @@
 ---
-outlet: The Globe and Mail · With Wendy Wong
-title: Facebook’s metaverse won’t be bound by physical borders – neither are human rights
-authors: [wendy_wong, jamie_duncan]
-date: 2021-11-05
-tags: [opinion, media]
+title: "Facebook’s metaverse won’t be bound by physical borders – neither are human rights"
+publication: "Commentary"
+byline: "Wendy H. Wong and Jamie Duncan"
+venue: "The Globe and Mail"
+original: "https://www.theglobeandmail.com/opinion/article-facebooks-metaverse-wont-be-bound-by-physical-borders-neither-are/"
+outlet: "The Globe and Mail"
+date: "2021-11-05"
 ---
-This opinion piece originally appeared in [*The Globe and Mail*](https://www.theglobeandmail.com/opinion/article-facebooks-metaverse-wont-be-bound-by-physical-borders-neither-are/).
+
+As Facebook announced its plans for the metaverse, we asked who would protect the rights of people in virtual spaces that cross national borders.
+
+## Original article
 
 *Wendy H. Wong is a professor of political science, the Canada research chair in global governance and civil society and the research lead of the Schwartz Reisman Institute for Technology and Society at the University of Toronto.*
 

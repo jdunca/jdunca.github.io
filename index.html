@@ -10,13 +10,13 @@ redirect_from:
   - /tags/research/
 ---
 <h1 class="label">Writing &amp; research</h1>
-{% assign items = site.posts | concat: site.data.papers | sort: 'date' | reverse %}
+{% assign items = site.posts %}
 {% for item in items %}
 <a class="entry" href="{{ item.url }}">
-<time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%b %Y' }}</time>
-<div><span class="source">{{ item.outlet | escape }}</span>
+{% if item.year_only %}<time datetime="{{ item.date | date: '%Y' }}">{{ item.date | date: '%Y' }}</time>{% else %}<time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%b %Y' }}</time>{% endif %}
+<div><span class="source">{% if item.publication == "Book chapters" %}UBC Press · Book chapter{% elsif item.publication == "Policy papers" %}CIGI · Policy paper{% else %}{{ item.outlet | escape }}{% endif %}</span>
 <h2>{{ item.title | escape }}</h2>
-{% if item.summary %}<p>{{ item.summary }}</p>{% endif %}</div>
+{% if item.byline and item.byline != site.title %}<p>{{ item.byline }}</p>{% endif %}</div>
 <span class="arrow" aria-hidden="true">{% if item.url contains 'https:' %}↗{% else %}→{% endif %}</span>
 </a>
 {% endfor %}
