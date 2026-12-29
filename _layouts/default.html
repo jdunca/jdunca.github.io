@@ -6,12 +6,13 @@
 <meta name="theme-color" content="#0d0d0c">
 {% seo %}
 <link rel="icon" href="/assets/img/favicons/favicon.ico">
-<link rel="stylesheet" href="/assets/carbon.css?v=2">
+<link rel="stylesheet" href="/assets/carbon.css?v=3">
 <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="Jamie Duncan">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
+<a class="brand" href="/">{{ site.title }}</a>
 <nav aria-label="Main">
 {% assign pages = 'Home,Research,Teaching,About' | split: ',' %}
 {% for label in pages %}
@@ -23,9 +24,6 @@
 </header>
 <div class="wrap">
 <aside aria-label="Profile">
-<div class="name">{{ site.title }}</div>
-<div class="role">{{ site.role }}</div>
-<div class="uni">{{ site.institution }}</div>
 <div class="bio"><strong>{{ site.tagline }}</strong><p>{{ site.description }}</p></div>
 <div class="contact"><a href="mailto:{{ site.email }}">Email</a><a href="/cv/">CV</a><a href="https://orcid.org/0000-0002-5456-6486">ORCID ↗</a></div>
 </aside>
