@@ -8,8 +8,6 @@ outlet: "The Globe and Mail"
 date: "2022-10-22"
 ---
 
-We examine what Canada’s proposed privacy reforms leave out and how data trusts and co-operatives could give communities a say in the use of their data.
-
 ## Original article
 
 *Jamie Duncan is a PhD student at the Centre for Criminology and Sociolegal Studies at the University of Toronto.*

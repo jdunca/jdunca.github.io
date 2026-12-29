@@ -9,4 +9,6 @@ details: "39(1), 45–61"
 year_only: true
 ---
 
-What prevents people from obtaining federal records? Our analysis of government statistics on access to information requests identifies recurring obstacles to disclosure and examines whether the 2019 reforms to Canada’s Access to Information Act address them.
+## Abstract
+
+This paper examines the state of Canada’s federal access to information (ATI) regime. Drawing from literature on government transparency, we conceptualize Bill C-58 and the problems it proposes to address as a form of policy discordance. We assess the recent digitization of ATI in Canada by analyzing data on request abandonment, record exemptions, as well as variation by ministry. In so doing, we identify tensions between strategic narratives of “open, honest, government” and recent changes brought about through legislative amendments. We conclude by problematizing notions of proactive disclosure, open government, and transparency as currently promoted in the Canadian federal context.

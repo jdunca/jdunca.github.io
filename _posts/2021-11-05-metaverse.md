@@ -8,8 +8,6 @@ outlet: "The Globe and Mail"
 date: "2021-11-05"
 ---
 
-As Facebook announced its plans for the metaverse, we asked who would protect the rights of people in virtual spaces that cross national borders.
-
 ## Original article
 
 *Wendy H. Wong is a professor of political science, the Canada research chair in global governance and civil society and the research lead of the Schwartz Reisman Institute for Technology and Society at the University of Toronto.*

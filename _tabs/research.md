@@ -1,21 +1,10 @@
 ---
 title: Research
 ---
-## Zero-trust democracy
+## Publications
 
-How do public institutions decide who can be trusted online? My postdoctoral research examines how police and border agencies use identity checks, activity logs and continuous monitoring, and what oversight bodies can learn from those records.
-
-## The border as a platform
-
-My doctoral research traced 25 years of collaboration among Australia, Canada, New Zealand, the United Kingdom and the United States. I analysed policy documents, legislation and reviews of seven border apps to understand how governments share information and how travellers contest decisions.
-
-{% assign groups = "Journal articles|Book chapters|Policy papers|Commentary" | split: "|" %}
-{% for group in groups %}
-## {{ group }}
-{: #{{ group | slugify }} }
-
-{% assign works = site.posts | where: "publication", group %}{% for work in works %}- {{ work.byline }} ({{ work.date | date: "%Y" }}). [{{ work.title }}]({{ work.url }}). *{{ work.venue }}*{% if work.details %}, {{ work.details }}{% endif %}.
-{% endfor %}
+{% assign works = site.posts | where_exp: "post", "post.publication" | sort: "date" | reverse %}
+{% for work in works %}- {{ work.byline }} ({{ work.date | date: "%Y" }}). [{{ work.title }}]({{ work.url }}). *{{ work.venue }}*{% if work.details %}, {{ work.details }}{% endif %}.
 {% endfor %}
 
 ## In the news

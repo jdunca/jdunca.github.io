@@ -3,7 +3,7 @@ layout: default
 ---
 <article>
 {% if page.publication %}
-<a class="back" href="/research/#{{ page.publication | slugify }}">← {{ page.publication }}</a>
+<a class="back" href="/research/#publications">← Publications</a>
 <h1>{{ page.title | escape }}</h1>
 <p class="by">{{ page.byline }} · {% if page.year_only %}{{ page.date | date: "%Y" }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}<br>
 <em>{{ page.venue | escape }}</em>{% if page.details %}, {{ page.details }}{% endif %}</p>

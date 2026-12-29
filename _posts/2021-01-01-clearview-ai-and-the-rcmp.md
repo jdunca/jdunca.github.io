@@ -7,5 +7,3 @@ original: "https://www.huffpost.com/archive/ca/entry/clearview-ai-rcmp-role_ca_6
 outlet: "HuffPost Canada"
 year_only: true
 ---
-
-Public attention focused on how Clearview AI assembled its facial recognition database. We examine the responsibility of the RCMP for its decision to use the service and the questions that decision raises for police oversight.
