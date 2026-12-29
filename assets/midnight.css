@@ -1,0 +1,60 @@
+:root{color-scheme:dark;--mint:#82f1d0;--soft:#b2c6d9;--rule:#a6cde626}
+*{box-sizing:border-box}
+body{margin:0;color:#f2f6fd;background:#081422 radial-gradient(ellipse at 12% 30%,#0c3241,transparent 54%) fixed;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a{color:var(--mint);text-underline-offset:.22em}
+a:hover{color:white}
+:focus-visible{outline:2px solid var(--mint);outline-offset:5px}
+.skip{position:absolute;top:-100px}.skip:focus{top:0;background:#081422}
+.wrap{width:min(89%,1210px);margin:auto;display:grid;grid-template-columns:35% 58%;gap:7%;padding:clamp(40px,8vh,96px) 0 100px}
+header{align-self:start;position:sticky;top:6vh}
+.identity{display:block;color:inherit;text-decoration:none;font-size:clamp(36px,4vw,58px);font-weight:730;line-height:1.1;letter-spacing:-.052em}
+.identity img{display:block;object-fit:contain;margin:0 0 16px -5px}
+.role{margin-top:16px;font-size:1.08em;letter-spacing:-.02em;color:var(--mint);font-weight:600;line-height:1.4}
+.uni{color:#dae7f2;line-height:1.4;margin-top:3px}
+.bio{margin-top:30px;max-width:38ch}
+.bio strong{font-weight:600;letter-spacing:-.02em}
+.bio p,.entry p{margin:7px 0 0;color:var(--soft)}
+nav{display:grid;justify-items:start;gap:5px;margin:30px 0}
+nav a,.contact a{text-decoration:none;font-size:.93rem;padding:3px 0;font-weight:550}
+nav a{color:var(--soft);display:flex;align-items:center;gap:13px}
+nav a:before{content:"";height:1px;width:25px;background:currentColor}
+nav a[aria-current],nav a:hover{color:white}
+nav a[aria-current]:before,nav a:hover:before{width:46px;background:var(--mint);height:2px}
+.contact{display:flex;gap:24px}
+main{min-width:0}
+.label{font-size:.81rem;text-transform:uppercase;letter-spacing:.23em;margin:10px 0 15px;font-weight:650}
+.entry{display:grid;grid-template-columns:5.6rem 1fr 24px;gap:12px;padding:25px 0 28px;border-bottom:1px solid var(--rule);text-decoration:none;color:inherit}
+time,.source{font-size:.86rem;line-height:1.6;display:block;color:var(--soft)}
+time{font-variant-numeric:tabular-nums;color:var(--mint);font-weight:550}
+.entry h2{margin:6px 0 0;letter-spacing:-.028em;font-size:clamp(20px,1.74vw,26px);line-height:1.23;text-wrap:pretty}
+.entry p{font-size:1rem;line-height:1.5}
+.arrow{font-size:1.4rem;margin-top:20px;color:var(--mint)}
+.entry:hover h2,.entry:focus-visible h2{color:var(--mint)}
+.entry:hover .arrow{transform:translateX(4px)}
+@media(prefers-reduced-motion:no-preference){nav a:before,.arrow,.entry h2{transition:all .18s ease}}
+article{overflow-wrap:anywhere;color:#d6e2ee;line-height:1.72}
+article h1,article h2,article h3{letter-spacing:-.03em;line-height:1.2;color:white;margin:1.5em 0 .5em}
+article h1:first-of-type{font-size:clamp(30px,3.2vw,46px);margin-top:.25em}
+article h1:not(:first-of-type){font-size:1.55em}
+article img{max-width:100%;height:auto}
+article li{margin:.8em 0}
+article ul{padding-left:1.2em}
+.by,.back{font-size:.9em}.by{color:var(--soft)}
+blockquote{border-left:2px solid var(--mint);margin:2em 0;padding-left:1em}
+pre,table{display:block;overflow:auto;background:#050d17;padding:1rem;font-size:.86rem;line-height:1.6}
+.highlight .s,.highlight .s2,.highlight .k{color:var(--mint)}
+.highlight .c,.highlight .c1{color:#a1b3ca}
+@media(max-height:730px){header{position:static}}
+@media(max-width:980px){.entry{grid-template-columns:1fr 24px;gap:4px}.entry time{grid-column:1/-1}.arrow{margin-top:0}header{position:static}}
+@media(max-width:780px){
+.wrap{display:block;max-width:620px;padding:30px 0 60px}
+.identity{display:flex;align-items:center;gap:14px;font-size:2.2rem}
+.identity img{width:65px;height:65px;margin:0}
+.role,.uni{font-size:1rem}
+.bio{margin-top:20px;max-width:none}
+nav{display:flex;justify-content:space-between;margin:22px 0 10px;border-block:1px solid var(--rule);padding:8px 0}
+nav a:before{display:none}nav a[aria-current]{color:var(--mint)}
+main{margin-top:38px}.label{margin-bottom:0}
+body:has(article) .bio,body:has(article) .role,body:has(article) .uni,body:has(article) .contact{display:none}
+}
+@media print{header nav,.bio,.contact,.back{display:none}.wrap{display:block;padding:0}header{position:static}body,article,a,article h1,article h2,.identity,.role,.uni{background:white;color:black}}

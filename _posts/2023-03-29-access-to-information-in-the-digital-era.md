@@ -1,4 +1,5 @@
 ---
+outlet: Canadian Public Administration · With Alex Luscombe
 title: Access to information research in the digital era
 date: 2023-03-29
 authors: [alex_luscombe, jamie_duncan]

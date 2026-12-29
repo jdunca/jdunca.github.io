@@ -1,4 +1,5 @@
 ---
+outlet: Methods · R
 title: Cleaning legislation for computational analysis
 
 author: jamie_duncan

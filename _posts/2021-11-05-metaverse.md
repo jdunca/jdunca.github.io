@@ -1,4 +1,5 @@
 ---
+outlet: The Globe and Mail · With Wendy Wong
 title: Facebook’s metaverse won’t be bound by physical borders – neither are human rights
 authors: [wendy_wong, jamie_duncan]
 date: 2021-11-05

@@ -1,7 +1,12 @@
 ---
-# the default layout is 'page'
-icon: fas fa-user
-order: 1
+title: About
 ---
+I’m Jamie Duncan, a {{ site.role }} at the {{ site.institution }} and a postdoctoral affiliate of the Schwartz Reisman Institute for Technology and Society at the University of Toronto.
 
-Jamie Duncan is a PhD candidate at the University of Toronto’s Centre for Criminology and Sociolegal Studies. He is a fellow of Massey College and the Schwartz-Reisman Institute for Technology and Society. Jamie is an interdisciplinary social scientist studying information policy, technology governance, and security. His work has appeared in academic journals like *The British Journal of Criminology* and *Internet Policy Review* as well as popular outlets like *The Globe and Mail*. Jamie’s doctoral research investigates the role of technology adoption in deepening international cooperation on border security among the Five Eyes partners (Australia, Canada, New Zealand, the United Kingdom, and United States). This work is supported by a Canada Graduate Scholarship in Honour of Nelson Mandela.
+I study the people and institutions behind digital systems. When a traveller uses an app to cross a border, for example, several governments and private companies may have a hand in the decision. Who can explain what happened if something goes wrong? Where can the traveller turn?
+
+I use access to information requests, interviews and computational analysis to investigate questions like these. I also work with public agencies on policing, human rights and oversight.
+
+I completed my PhD in Criminology and Sociolegal Studies at the University of Toronto in 2026.
+
+[Get in touch](mailto:{{ site.email }}) · [View my CV](/cv/)

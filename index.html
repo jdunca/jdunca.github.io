@@ -1,4 +1,22 @@
 ---
-layout: home
-# Index page
+layout: default
+redirect_from:
+  - /posts/
+  - /tags/
+  - /tags/media/
+  - /tags/data/
+  - /tags/opinion/
+  - /tags/methods/
+  - /tags/research/
 ---
+<h1 class="label">Writing &amp; research</h1>
+{% assign items = site.posts | concat: site.data.papers | sort: 'date' | reverse %}
+{% for item in items %}
+<a class="entry" href="{{ item.url }}">
+<time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%b %Y' }}</time>
+<div><span class="source">{{ item.outlet | escape }}</span>
+<h2>{{ item.title | escape }}</h2>
+{% if item.summary %}<p>{{ item.summary }}</p>{% endif %}</div>
+<span class="arrow" aria-hidden="true">{% if item.url contains 'https:' %}↗{% else %}→{% endif %}</span>
+</a>
+{% endfor %}

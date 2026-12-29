@@ -1,4 +1,5 @@
 ---
+outlet: Internet Policy Review
 
 title: Data protection beyond data rights – governing data production through collective intermediaries
 

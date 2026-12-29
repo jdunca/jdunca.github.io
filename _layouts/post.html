@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<article>
+<a class="back" href="/">← Writing &amp; research</a>
+<h1>{{ page.title | escape }}</h1>
+<p class="by">{{ page.date | date: "%B %-d, %Y" }} · {% for key in page.authors %}{{ site.data.authors[key].name }}{% unless forloop.last %}, {% endunless %}{% else %}Jamie Duncan{% endfor %}</p>
+{{ content }}
+</article>

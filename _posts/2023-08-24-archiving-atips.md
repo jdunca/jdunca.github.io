@@ -1,4 +1,5 @@
 ---
+outlet: Methods · Internet Archive
 
 title: Archiving access to information and freedom of information requests
 

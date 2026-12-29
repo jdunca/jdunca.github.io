@@ -1,4 +1,5 @@
 ---
+outlet: The Globe and Mail · With Wendy Wong
 title: Data rights will not save democracy
 authors: [jamie_duncan, wendy_wong]
 tags: [opinion, media]
