@@ -1,8 +1,6 @@
 ---
 title: Research
 ---
-## Publications
-
 {% assign works = site.posts | where_exp: "post", "post.publication" | sort: "date" | reverse %}
 {% for work in works %}- {{ work.byline }} ({{ work.date | date: "%Y" }}). [{{ work.title }}]({{ work.url }}). *{{ work.venue }}*{% if work.details %}, {{ work.details }}{% endif %}.
 {% endfor %}
