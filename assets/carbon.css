@@ -1,0 +1,96 @@
+:root {
+  color-scheme: dark;
+  --paper: #0d0d0c;
+  --ink: #fff7e9;
+  --soft: #d2cdc4;
+  --accent: #ffac2c;
+  --line: #645f56;
+}
+* { box-sizing:border-box }
+body {
+  width:min(92%,1340px);
+  margin:0 auto;
+  background:var(--paper);
+  color:var(--ink);
+  font:17px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+a {color:var(--accent);text-underline-offset:.2em}
+a:hover {color:var(--ink)}
+:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+.skip {position:absolute;left:-9999px}
+.skip:focus {left:4%;top:5px;background:var(--paper);padding:10px}
+header,nav,.brand,.contact {display:flex;align-items:center}
+header {justify-content:space-between;padding:21px 0;border-bottom:1px solid var(--ink)}
+.brand,nav a {color:inherit;text-decoration:none}
+.brand {font-size:clamp(22px,2.2vw,32px);font-weight:700;line-height:1;letter-spacing:-.045em;gap:14px}
+.brand:before {content:"";background:var(--accent);width:.45em;height:.45em}
+nav {gap:clamp(20px,3vw,52px);font-size:1.08em}
+nav [aria-current],nav a:hover,.brand:hover {color:var(--accent)}
+.wrap {display:grid;grid-template-columns:30% 65%;gap:5%;padding:clamp(32px,4vw,65px) 0 100px}
+aside {max-width:36ch;align-self:start;position:sticky;top:40px;font-size:clamp(17px,1.4vw,21px);line-height:1.42;letter-spacing:-.015em}
+aside img {display:block;object-fit:contain;margin:0 0 16px -4px}
+.name,.label,article h1:first-of-type {font-size:clamp(34px,3.55vw,54px);letter-spacing:-.052em;font-weight:700;line-height:1.07;margin:0;text-wrap:balance}
+.name {margin-bottom:19px}
+.role,.uni {text-wrap:pretty}
+.uni {color:var(--soft);margin-top:6px}
+.bio {margin-top:32px}
+.bio strong {font-size:1.12em;display:block;line-height:1.23;letter-spacing:-.025em;text-wrap:balance}
+.bio p {margin:14px 0 25px;color:var(--soft)}
+.contact {gap:22px;font-weight:500;font-size:.95em}
+main {min-width:0}
+.label {padding-bottom:30px;border-bottom:1px solid var(--ink)}
+.entry {
+  display:grid;grid-template-columns:clamp(90px,8vw,125px) minmax(0,1fr) 28px;
+  gap:16px;padding:25px 0 28px;border-bottom:1px solid var(--line);
+  text-decoration:none;color:inherit;
+}
+time {color:var(--accent);font:500 clamp(14px,1.16vw,17px)/1.5 ui-monospace,Menlo,monospace;white-space:nowrap}
+.source {display:block;font-size:.92rem;line-height:1.5;color:var(--soft)}
+.entry h2 {font-size:clamp(22px,2.05vw,31px);line-height:1.13;letter-spacing:-.035em;margin:7px 0 0;text-wrap:pretty}
+.entry p {margin:10px 0 0;color:var(--soft);font-size:clamp(16px,1.32vw,20px);line-height:1.4}
+.arrow {color:var(--accent);font-size:1.8rem;line-height:1;margin-top:27px;text-align:right}
+.entry:is(:hover,:focus-visible) h2 {color:var(--accent)}
+article {overflow-wrap:anywhere;color:var(--soft);line-height:1.7;max-width:73ch}
+article h1,article h2,article h3 {letter-spacing:-.03em;line-height:1.2;color:var(--ink);margin:1.5em 0 .5em}
+article h1:first-of-type {margin-bottom:.65em}
+article h1:not(:first-of-type) {font-size:1.55em}
+article img {max-width:100%;height:auto}
+article li {margin:.8em 0}
+article ul {padding-left:1.2em}
+.by,.back {font-size:.93em}
+.back {display:inline-block;margin-bottom:1.5em}
+blockquote {border-left:2px solid var(--accent);margin:2em 0;padding-left:1em}
+pre,table {display:block;overflow:auto;background:#191817;padding:1rem;font-size:.86rem;line-height:1.6}
+.highlight :is(.s,.s2,.k) {color:#ffc570}
+.highlight :is(.c,.c1) {color:#bcb6ae}
+@media(max-height:720px){aside{position:static}}
+@media(max-width:950px){
+  aside {position:static}
+  .entry {grid-template-columns:minmax(0,1fr) 24px;gap:6px}
+  .entry time {grid-column:1/-1}
+  .arrow {margin-top:0}
+}
+@media(max-width:760px){
+  body {width:89%;max-width:620px}
+  header {flex-wrap:wrap;gap:20px;padding:22px 0 14px}
+  nav {font-size:1rem;justify-content:space-between;width:100%;gap:6px}
+  .brand {font-size:26px}
+  .wrap {display:block;padding:26px 0 60px}
+  aside {max-width:none;margin-bottom:38px}
+  aside img {float:right;width:74px;height:74px;margin:0 0 8px 12px}
+  .name {display:none}
+  .role {font-weight:600}
+  .uni {font-size:.94em}
+  .bio {clear:both;margin-top:24px}
+  .bio p {margin:8px 0 16px}
+  .label {font-size:32px;padding-bottom:18px}
+  .entry {padding:20px 0}
+  body:has(article) aside {display:none}
+}
+@media print {
+  body,.role,.uni,article,article h1,article h2,a {background:white;color:black}
+  header nav,.bio,.contact,.back,aside img,.name {display:none}
+  .wrap {display:block;padding:0}
+  aside {position:static;max-width:none;margin-bottom:20px}
+}

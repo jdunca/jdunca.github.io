@@ -3,20 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#081422">
+<meta name="theme-color" content="#0d0d0c">
 {% seo %}
 <link rel="icon" href="/assets/img/favicons/favicon.ico">
-<link rel="stylesheet" href="/assets/midnight.css">
+<link rel="stylesheet" href="/assets/carbon.css">
 <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="Jamie Duncan">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
 <header>
-<a class="identity" href="/"><img src="{{ site.avatar }}" alt="" width="92" height="92"><span>{{ site.title }}</span></a>
-<div class="role">{{ site.role }}</div>
-<div class="uni">{{ site.institution }}</div>
-<div class="bio"><strong>{{ site.tagline }}</strong><p>{{ site.description }}</p></div>
+<a class="brand" href="/">{{ site.title }}</a>
 <nav aria-label="Main">
 {% assign pages = 'Home,Research,Teaching,About' | split: ',' %}
 {% for label in pages %}
@@ -25,8 +21,16 @@
 <a href="{{ path }}"{% if page.url == path %} aria-current="page"{% endif %}>{{ label }}</a>
 {% endfor %}
 </nav>
-<div class="contact"><a href="mailto:{{ site.email }}">Email</a><a href="/cv/">CV</a><a href="https://orcid.org/0000-0002-5456-6486">ORCID ↗</a></div>
 </header>
+<div class="wrap">
+<aside aria-label="Profile">
+<img src="{{ site.avatar }}" alt="" width="96" height="96">
+<div class="name">{{ site.title }}</div>
+<div class="role">{{ site.role }}</div>
+<div class="uni">{{ site.institution }}</div>
+<div class="bio"><strong>{{ site.tagline }}</strong><p>{{ site.description }}</p></div>
+<div class="contact"><a href="mailto:{{ site.email }}">Email</a><a href="/cv/">CV</a><a href="https://orcid.org/0000-0002-5456-6486">ORCID ↗</a></div>
+</aside>
 <main id="main">{{ content }}</main>
 </div>
 </body>
